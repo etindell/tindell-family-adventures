@@ -1,0 +1,5 @@
+_codex_trip_work/
+trips/*/selected_photos.json
+*.tmp
+.DS_Store
+Thumbs.db
