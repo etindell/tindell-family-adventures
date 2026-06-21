@@ -30,6 +30,12 @@ trips/
 
 The homepage has the casual password gate. Trip pages do not have separate password prompts.
 
+## Comments
+
+The homepage and each trip page include a comments section powered by `assets/comments.js`.
+
+Comments are saved in the visitor's browser with `localStorage`, so they work on a static GitHub Pages site without a backend. They are private to that browser/device and do not sync across visitors. Use the section's `Export` button to download a JSON copy of the notes for that page.
+
 ## Adding A Trip
 
 Invoke the Codex skill:
